@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="dieinahole.css">
+<script src = dieinahole.js></script>
+<head>
+<title>die in a hole</title>
+
+</head>
+
+
+<body style = "background-image: url(holebg.png); background-size:cover;">
+
+
+<div class="video-container">
+    <video id="fallingvideo" style = "position: absolute;object-fit: cover; ">
+    <source src="holefalling.mp4" type="video/mp4">
+    </video>
+</div>
+
+
+
+<div> <!-- endgame -->
+        <h2 id = "endtext1" style = "position: relative; text-align: center;  top: 70px; color: white;"> You died in a hole. </h2>
+        <div id = "endtext2" style = "position: relative; text-align: center;  top: 70px; color: white; display: inline-block">
+            <p  > Score: </p>  
+            <p style = "color: yellow; margin-top: -31.5px; margin-left: 110px;"> 0</p>   
+
+        </div>
+
+        <div  class = "button" onclick = "init()" id = "restartbutton" style = "margin:auto;">
+            
+            <img src = "button.png" style = "position: relative;max-width: 400px; margin-top:115px;">
+            <p style = "position: relative; margin-top:-37px;text-align: center; color:white;">
+                    ok now get back to work
+            </p>
+        </div>
+</div>
+
+
+<div> <!-- start -->
+    <h2 id = "starttext" style = "position: relative; text-align: center; top: 70px;"> Do you feel like dying in a hole? </h2><br>
+    <div  class = "button" onclick = "startf()" id = "startbutton" style = "margin:auto;">
+     
+        <img src = "button.png" style = "position: relative;max-width: 400px; margin-top:70px; ">
+        <p style = "position: relative; margin-top:-37px;text-align: center; color:white;">
+                yes
+        </p>
+    </div>
+</div>
+
+<div> <!-- info -->
+    <div  class = "infobutton" onclick = "infobuttonclick()" id = "infobutton" style = "margin:auto;">
+     
+        <img src = "infobutton.png" style = "max-width: 50px;">
+       
+    </div>
+    <div style = "position: fixed;  top:30px; left:20%;">
+        <img id = "infowindow" src = "infowindow_white.png" style = " width: 880px; max-height:600px; ">
+
+        <div id = "infotext" style = "margin-top: -550px; margin-left: 70px;"> 
+            <h2 style = "text-align: left; font-size: 18px;">Do you ever feel like dying in a hole? </h2>
+            <h3 style = "text-align: left; font-size: 16px;"> Then this is the site for you! </h3><br>
+            <p style = "text-align: left; font-size: 16px; width:60%;"> i made this because i sometimes feel like dying in a hole and i like goofy websites. </p>
+            <p style = "text-align: left; font-size: 16px; width:60%;"> all graphics on this site made by me, font from <a href = "https://int10h.org/oldschool-pc-fonts/fontlist/font?ibm_cgathin" target = "_blank" class = "button" style = "color:black;">here</a> </p>
+
+            <br><p style = "text-align: left; font-size: 16px; width:60%;"> random stuff: </p>
+
+            <a style = "text-align: left; font-size: 16px; width:60%; color: black;"  target = "_blank" class = "button"href = "https://docs.google.com/forms/d/e/1FAIpQLSdvsbiWqJqdMHCtX-WOhxBNgch-tmfv9uoRVNQ5z2AscKVQYA/viewform?usp=dialog">send feedback/contact me/say hi</a>
+            <a style = "text-align: left; font-size: 16px; width:60%; color: black;"  target = "_blank" class = "button"href = "https://leile-net.github.io/leile.github.io/index.html">personal website</a>
+
+            
+            <div class = "button" onclick = "closeinfo()" style = "margin-top: 150px; margin-left:180px;" >
+                <img src = "button.png" style = "max-width:310px; margin: auto;" >
+                <p style = "color: white; margin-top: -30px; text-align: center;"> close </p>
+            </div>
+
+
+        </div>
+    </div>
+
+</div>
+
+<script>init()</script>
+
+
+</body>
+</html>
